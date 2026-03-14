@@ -164,7 +164,7 @@ namespace MinimapMod {
             ShowLocationLabel = Config.Bind("Zone label", "ShowLocationLabel", true,
                 "Reveal what Zone & Area you're in above the minimap. Updated every 0.25 seconds");
 
-            LocationLabelPosition = Config.Bind("Zone label", "LabelPosition", "Top",
+            LocationLabelPosition = Config.Bind("Zone label", "Label Position (might require Offset adjustment)", "Top",
                 new ConfigDescription(
                     "Position of the zone label relative to the minimap edge. Top = floats above, Bottom = floats below.",
                     new AcceptableValueList<string>("Top", "Bottom")));
