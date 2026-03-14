@@ -1,3 +1,5 @@
+<p align="center"><img src="https://i.ibb.co/ZztJ3FT9/Arrow-Blue-128px.png" alt="ModIcon"/></p>
+
 ## GTFO Minimap -- Client-side
 
 
